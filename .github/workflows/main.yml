@@ -1,0 +1,20 @@
+name: auth-gateway
+
+on:
+  push:
+    branches:
+      - 'auth-gateway'
+      - 'main'
+  pull_request:
+    branches:
+      - 'auth-gateway'
+      - 'main'
+
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout code
+        uses: actions/checkout@v2
+      - name: Run echo
+        run: echo "Hello from GitHub Actions!"
